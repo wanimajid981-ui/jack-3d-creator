@@ -32,7 +32,7 @@ export function HeroSection() {
 
       <FadeIn className="relative z-10 mt-6 overflow-hidden sm:mt-4 md:-mt-5" delay={0.15} y={40}>
         <h1 className="hero-heading w-full whitespace-nowrap text-center text-[14vw] font-black uppercase leading-none tracking-tight sm:text-[15vw] md:text-[16vw] lg:text-[17.5vw]">
-          Hi, i&apos;m jack
+          Hi, i&apos;m Venom
         </h1>
       </FadeIn>
 
@@ -44,7 +44,7 @@ export function HeroSection() {
         <FadeIn delay={0.6} y={30}>
           <img
             src={PORTRAIT_URL}
-            alt="Jack portrait"
+            alt="Venom portrait"
             className="h-auto w-full object-contain"
             draggable={false}
           />
