@@ -3,7 +3,7 @@ import react from '@vitejs/plugin-react';
 
 export default defineConfig({
   plugins: [react()],
-  base: '/preset-sites/jack-3d-creator/',
+  base: './',
   build: {
     outDir: 'dist',
     emptyOutDir: true,
